@@ -54,106 +54,73 @@ Given your time-sensitive vision, you need to laser-focus your research on aspec
 
 **In summary, for a time-strict vision towards proof of concept, prioritize safety and core functionality. Focus your initial research on the biggest unknowns and leverage existing technologies. Aim for a tangible demonstration that shows the *potential* of your sleep console, even in a simplified form. Don't get bogged down in complex features or perfect solutions at this stage.**Okay, let's create another flow diagram, this time focusing on the factors that drive the *process* of developing your sleep console, rather than just the components. This addresses your concerns about budget, safety, and the challenges of making this a reality.
 
-A: Water Related Considerations
+**A: Water Related Considerations**
 
 Water Volume Requirements
-
 Water Temperature Control (Heating & Cooling)
-
 Water Purity & Filtration
-
 Dissolved Substances (Minerals, Salts, Potential Medications)
-
 Water Pressure within the Tank
-
 Fluid Dynamics & Circulation
-
 Buoyancy & User Comfort in Water
-
 Potential for Electrolysis (Water Treatment)
-
 Leak Prevention & Detection
 
-B: Tank Construction or Design Considerations
+**B: Tank Construction or Design Considerations**
 
-A -> B:
+**A -> B:**
 
 Material Selection (Waterproof, Pressure-Resistant, Biocompatible) influenced by water chemistry and pressure.
-
 Size & Shape (Ergonomics, User Comfort, Water Volume) influenced by water volume needs.
-
 Sealing Mechanisms (Water-Tight, Pressure-Resistant) influenced by water pressure.
-
 Hatch Design (Safe Entry/Exit, Sealing) influenced by water pressure and user safety.
-
 Integration of Plumbing (Water Fill/Drain, Circulation) driven by water management.
-
 Integration of Heating/Cooling Elements (Efficiency, Safety) related to temperature control.
-
 Accommodation of Sensors & Delivery Systems (Biofeedback, Medications) within the water environment.
-
 Camera Integration (Waterproof, Visibility) for monitoring.
 
-C: Energy Consumption Standards or Design Workflow
+**C: Energy Consumption Standards or Design Workflow**
 
-A -> C:
+**A -> C:**
 
 Power Requirements for Water Heating/Cooling influenced by water volume and desired temperature range.
-
 Power for Filtration & Circulation Pumps related to water volume and purity needs.
-
 Energy for Potential Electrolysis (Water Treatment) dependent on treatment method.
-
 Power for Sensors & Computer Systems (Efficiency, Battery Backup if needed).
-
 Design Workflow prioritizing energy-efficient components and system architecture.
 
-D: Computer Language or Computer Architecture for System Engineering
+**D: Computer Language or Computer Architecture for System Engineering**
 
-A -> D:
+**A -> D:**
 
 Choice of Language for Water Monitoring & Control (Python, C++, MicroPython) based on sensor interfacing and real-time requirements.
-
 Language for Data Analysis & Machine Learning (Python, Julia) influenced by the complexity of water parameter analysis and potential for predictive maintenance.
-
 Architecture for Integrating Water System Data with Overall Control System.
 
-E: User Safety, Bio Metrics or Control from Inside the System
+**E: User Safety, Bio Metrics or Control from Inside the System**
 
-A -> E:
+**A -> E:**
 
 Safety Protocols related to water immersion (Drowning Prevention, Emergency Exit).
-
 Biofeedback Sensors (Waterproof, Accurate Readings in Fluid).
-
 Internal Controls for Users (Comfort Adjustments, Emergency Signals).
-
 Monitoring Water Quality for User Health.
-
 Pressure Regulation Safety Limits.
-
 Temperature Safety Limits.
 
-B -> E:
+**B -> E:**
 
 Tank Integrity & Pressure Resistance to prevent leaks or implosion/explosion.
-
 Safe Hatch Mechanisms (Locking, Emergency Release).
-
 Ergonomic Design to prevent physical strain or discomfort.
-
 Material Biocompatibility to avoid skin irritation in prolonged immersion.
 
-D -> E:
+**D -> E:**
 
 Reliable Data Acquisition from Biofeedback Sensors.
-
 Accurate Control of Environmental Parameters (Temperature, Pressure, Water Flow).
-
 Safe & Precise Delivery of Medications (if applicable).
-
 Secure System to prevent unauthorized access or control.
-
 User Interface for Safe and Intuitive Control.
 
 Emergency Protocols Integrated into the Software.
