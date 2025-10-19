@@ -19,7 +19,7 @@ Added **quick‑look reading links**, **key standards**, and **practical “firs
 | **Testing method** | You need evidence for safety‑case documents. | **Hydrostatic test**: pressurise the closed loop to 1.5× operating pressure, soak 30 min, inspect for visual leaks and sensor output drift. | IEC 60529 Annex C – “Testing procedures for IP68”. |
 | **Co‑ating / anti‑microbial layer** | Long‑term exposure to water can lead to bio‑film on the interior of the suit. | Apply a **silver‑ion or copper‑infused polymer coating** (EPA‑registered) to the inner surface of the suit; validate with ASTM E2149 (antimicrobial activity). | ASTM E2149‑13a – “Quantitative Suspension Test”. |
 
-### “One‑page” checklist you can paste into a GitHub Issue
+### “One‑page” checklist one did paste into a GitHub Issue
 
 ```markdown
 - [ ] Enclosure rated IP68 (water ingress test completed, report attached).
@@ -115,7 +115,7 @@ void loop() {
 | **Exception‑safe resource handling** | Opening file, turning on pump, enabling LED | Use **RAII‑style** in C++ (`class Guard { Guard() {pump.on(); } ~Guard() {pump.off(); } };`) so any exception automatically shuts down hardware. | “C++ Core Guidelines – Resource Management”. |
 | **Logging with redundancy** | Critical events must survive a crash | Write logs to **two separate media** (internal flash + external micro‑SD) using a checksum. On boot, compare both; if they differ, flag a “log‑corruption” alarm. | “Reliability‑Centred Design – Redundant Logging” (NASA Tech Memo 1990). |
 
-### Quick “GitHub‑issue” template for a safety‑critical module
+### Quick “GitHub‑issue” template for a safety‑critical module (this is currently in the issues tab)
 
 ```markdown
 ## Title
@@ -167,7 +167,7 @@ Implement a dual‑core watchdog on ESP32‑S3 that monitors the main control lo
 
 ---
 
-## 📦 How to Turn This Into a **Git‑Driven Development Flow**
+## 📦 How One is maybe Turning This Into a **Git‑Driven Development Flow**
 
 1. **Create three top‑level directories** in your repo.  
 
